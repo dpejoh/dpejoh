@@ -2,7 +2,7 @@
 config:
   name:        [dpejoh]
   website:     [dpejoh.com]
-  daily_stack: [.ts, .js, .tsx, .html, .css, .sh, .c, .ai, .ps]
-  focus:       [Android, Web, UI/UX]
-  tools:       [Figma, Illustrator, Photoshop, Affinity]
+  daily_stack: [.ts, .css, .sh, .c, .cpp, ,rs, .qml, .lua, .ai]
+  focus:       [Linux, Android, Web, UI/UX]
+  tools:       [Zed, Figma, Illustrator]
   contact:     [t.me/dpejoh, x.com/dpejoh, reddit.com/u/dpejoh]
